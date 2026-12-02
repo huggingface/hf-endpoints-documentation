@@ -4,7 +4,7 @@
 
 ### In which regions can I deploy an Inference Endpoints?
 Inference Endpoints are currently available in North America and Europe. Through the API, you can pick one with `compute.geoRegion`
-(`north-america` or `europe`); without it, we choose where your Endpoint runs. Not every instance is offered in both regions.
+(`us` or `eu`); without it, we choose where your Endpoint runs. Not every instance is offered in both regions.
 If you need to deploy in a different region, please let us know.
 
 ### Can I access the instance my Endpoint is running on?

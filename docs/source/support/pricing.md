@@ -32,6 +32,8 @@ The table below shows currently available GPU instances and their hourly pricing
 | nvidia-t4           | x4            | $3          | 4    | 64 GB   | NVIDIA T4                     |
 | nvidia-l4           | x1            | $0.8        | 1    | 24 GB   | NVIDIA L4                     |
 | nvidia-l4           | x4            | $3.8        | 4    | 96 GB   | NVIDIA L4                     |
+| nvidia-a10g         | x1            | $1          | 1    | 24 GB   | NVIDIA A10G                   |
+| nvidia-a10g         | x4            | $5          | 4    | 96 GB   | NVIDIA A10G                   |
 | nvidia-l40s         | x1            | $1.8        | 1    | 48 GB   | NVIDIA L40S                   |
 | nvidia-l40s         | x4            | $8.3        | 4    | 192 GB  | NVIDIA L40S                   |
 | nvidia-l40s         | x8            | $23.5       | 8    | 384 GB  | NVIDIA L40S                   |

@@ -31,7 +31,7 @@ After connecting, ask your assistant to use the Inference Endpoints tools. Examp
 
 - "Deploy `meta-llama/Llama-3.2-1B-Instruct` on GPU under my `research` org, with autoscaling between 0 and 3 replicas, and let me know once it's running."
 - "My `chatbot-prod` endpoint feels slow. Check its metrics and recent logs over the last 30 minutes and tell me whether it's a scaling issue or an error spike."
-- "Compare GPU quotas across my orgs and suggest the cheapest provider and region I still have quota for."
+- "Compare GPU quotas across my orgs and suggest the cheapest instance I still have quota for."
 - "Check if `Qwen/Qwen2.5-7B-Instruct` is in the catalog; if not, get a recommended config for it and show me the diff against my existing `qwen-endpoint`."
 - "Why did my `my-endpoint` endpoint fail last night? Check its status, replicas, and logs around the time it went down."
 - "Who paused the `summarizer-prod` endpoint, and when? Resume it if it's currently paused."

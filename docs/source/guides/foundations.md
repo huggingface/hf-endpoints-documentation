@@ -71,7 +71,7 @@ API tokens, quotas, audit logs, and catalog links. The avatar menu in the top-ri
 ![account](https://raw.githubusercontent.com/huggingface/hf-endpoints-documentation/main/assets/foundations/5-account.png)
 
 ## Quotas
-The Quotas section displays your current resource usage and limits across different cloud providers and hardware types.
+The Quotas section displays your current resource usage and limits for each instance type.
 Access this view to monitor consumption and request additional capacity when needed.
 
 Note that:
